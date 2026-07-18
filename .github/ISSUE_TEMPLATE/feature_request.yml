@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a focused improvement to WinFan.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What task or decision should this make easier?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed direction
+      description: Describe the smallest useful behavior or design.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Hardware or safety constraints
+      description: Include Windows, sensor, accessibility, or privacy considerations.

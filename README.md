@@ -163,6 +163,9 @@ tests/                     deterministic core/chart/accessibility checks
 See [WINFAN_PROGRESS.md](WINFAN_PROGRESS.md) for the resumable implementation
 record and the explicit safety boundary.
 
+Contributions and bug reports are welcome through the repository templates;
+see [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
 ## License
 
 WinFan source code is released under the [MIT License](LICENSE). Optional
