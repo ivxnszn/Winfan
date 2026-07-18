@@ -1,0 +1,1 @@
+"""WinFan test suite."""
